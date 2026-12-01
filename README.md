@@ -54,9 +54,9 @@ Strategy Lab turns an idea into explicit rules, runs each strategy in its own si
 
 Strategy Lab was designed and built independently by Han Ning with AI assistance. Development used a cross-model workflow: U.S. and Chinese large language models and AI coding tools took separate roles in planning, development and independent audits.
 
-### Invitation prerelease · 0.11.18
+### Invitation prerelease · 0.11.19
 
-[Downloads and platform status](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.18) · [User guide](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.18-en.md)
+[Downloads and platform status](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.19) · [User guide](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.19-en.md)
 
 The evidence view records data coverage, execution assumptions and the limits of a historical replay. This screenshot uses synthetic data from an earlier interface.
 
@@ -64,7 +64,7 @@ The evidence view records data coverage, execution assumptions and the limits of
 
 - Core features are built and have passed internal acceptance using **synthetic data and simulated model responses**.
 - Validation with real market data, real AI models and long-running operation is **not yet complete**.
-- Mac Apple silicon and Windows x64 invitation packages are available as prereleases. See the release page for outstanding device checks.
+- The Apple silicon Mac ZIP is available as an invitation prerelease. Windows x64 is pending verification on the original failure device. See the release page for platform status.
 - Nothing here is investment advice.
 
 ---
@@ -116,9 +116,9 @@ Strategy Lab 把想法转成明确的规则，让每套策略在各自的模拟�
 
 Strategy Lab 由宁晗借助 AI 独立完成产品设计与开发。开发过程采用跨模型协作：中美大模型及 AI 编程工具分别承担规划、开发与独立审计。
 
-### 0.11.18 邀请预发布
+### 0.11.19 邀请预发布
 
-[下载及平台验收状态](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.18) · [中文使用说明](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.18-zh.md)
+[下载及平台验收状态](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.19) · [中文使用说明](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.19-zh.md)
 
 研究证据页列明数据覆盖、模拟成交假设及历史回放的适用范围。下图为早期版本界面，全部行情为合成数据。
 
@@ -126,7 +126,7 @@ Strategy Lab 由宁晗借助 AI 独立完成产品设计与开发。开发过程
 
 - 核心功能已完成开发，并使用**合成数据和模拟模型响应**通过内部验收。
 - 真实行情数据、真实大模型以及长期运行的验证**尚未完成**。
-- Mac Apple 芯片版和 Windows x64 版以邀请预发布形式提供下载，分平台实机进展见发行页。
+- Mac Apple 芯片版已提供邀请预发布下载。Windows x64 正在等待原故障机验证，尚未放行。各平台进展见发行页。
 - 本仓库内容不构成投资建议。
 
 ---
