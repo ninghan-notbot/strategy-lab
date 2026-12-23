@@ -54,9 +54,9 @@ Strategy Lab turns an idea into explicit rules, runs each strategy in its own si
 
 Strategy Lab was designed and built independently by Han Ning with AI assistance. Development used a cross-model workflow: U.S. and Chinese large language models and AI coding tools took separate roles in planning, development and independent audits.
 
-### Invitation prerelease · 0.11.33
+### Invitation prerelease · 0.11.34
 
-[Official NotBot Labs downloads](https://notbotlabs.com/downloads/#strategy-lab) · [GitHub mirror & status](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.33) · [User guide](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.33-en.md)
+[Official NotBot Labs downloads](https://notbotlabs.com/downloads/#strategy-lab) · [GitHub mirror & status](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.34) · [User guide](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.34-en.md)
 
 The evidence view records data coverage, execution assumptions and the limits of a historical replay. This screenshot uses synthetic data from an earlier interface.
 
@@ -116,9 +116,9 @@ Strategy Lab 把想法转成明确的规则，让每套策略在各自的模拟�
 
 Strategy Lab 由宁晗借助 AI 独立完成产品设计与开发。开发过程采用跨模型协作：中美大模型及 AI 编程工具分别承担规划、开发与独立审计。
 
-### 0.11.33 邀请预发布
+### 0.11.34 邀请预发布
 
-[NotBot Labs 官方下载中心](https://notbotlabs.com/zh/downloads/#strategy-lab) · [GitHub 镜像与验收状态](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.33) · [中文使用说明](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.33-zh.md)
+[NotBot Labs 官方下载中心](https://notbotlabs.com/zh/downloads/#strategy-lab) · [GitHub 镜像与验收状态](https://github.com/ninghan-notbot/strategy-lab-releases/releases/tag/v0.11.34) · [中文使用说明](https://github.com/ninghan-notbot/strategy-lab-releases/blob/main/Guide-0.11.34-zh.md)
 
 研究证据页列明数据覆盖、模拟成交假设及历史回放的适用范围。下图为早期版本界面，全部行情为合成数据。
 
